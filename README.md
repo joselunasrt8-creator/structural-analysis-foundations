@@ -45,6 +45,25 @@ Develops deterministic, representation-invariant structural analysis over canoni
 Investigates the minimal mathematical interface required for admissible structural analysis operators and studies the foundational properties shared by structural analyses independent of any specific application.
 
 
+## Evidence and Research Status
+
+This repository contains a three-paper research program, human-authored manuscript sources, seed research-object records, canonical specifications with bounded scope, and immutable PDF release artifacts. Its continuous LaTeX workflow checks whether each paper builds from its own source directory and preserves committed release PDFs as immutable artifacts.
+
+A successful manuscript build establishes build reproducibility for the source and toolchain used. Schema and fixture validation establish conformance to the declared schemas. Neither result, by itself, proves the mathematical claims, establishes independent acceptance of the theory, or demonstrates that the proposed foundations generalize across domains.
+
+Research-object authority is explicitly gated: seed records are not authoritative research objects. Implementations are conformance hypotheses against accepted research objects, not sources of research authority.
+
+### Current limits
+
+- The three papers develop a progression from workload-relative dependency to canonical structural analysis and foundational analysis operators; the existence of manuscripts and release PDFs is not itself independent validation of their claims.
+- Seed research-object records remain noncanonical until source extraction, dependencies, validation evidence, review, and explicit canonical authority assignment are complete.
+- A canonical specification does not automatically promote a corresponding seed record.
+- Conformance adapters and passing validation checks do not replace mathematical argument, independent review, or empirical evaluation where those are required.
+
+### Next validation boundary
+
+For each substantive claim, identify its authoritative source, assumptions, proof or derivation obligations, counterexamples, and independent review status. Keep mathematical validity, implementation conformance, manuscript build success, and publication status as separate determinations. Do not describe the research program as universally validated or complete without evidence supporting that scope.
+
 ## Research authority and artifact terms
 
 The repository uses four separate terms. The JSON records currently under `paper-*/research-objects/` are **seed records**, not authoritative research objects:
